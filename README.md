@@ -9,3 +9,5 @@
 ## 启动后端
 pip install -r requirements.txt
 uvicorn main:app --reload
+## 默认账号
+admin / 123456
