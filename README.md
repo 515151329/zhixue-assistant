@@ -13,3 +13,7 @@ uvicorn main:app --reload
 admin / 123456
 ## 前端运行
 用微信开发者工具打开项目，在详情-本地设置中勾选“不校验合法域名”。
+## 接口
+- POST /api/login
+- GET /api/todos
+- POST /api/ai/suggest
