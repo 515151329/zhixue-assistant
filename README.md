@@ -6,3 +6,6 @@
 - 后端：FastAPI
 - 鉴权：JWT
 - 大模型：后端代理调用
+## 启动后端
+pip install -r requirements.txt
+uvicorn main:app --reload
