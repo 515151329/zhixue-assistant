@@ -11,3 +11,5 @@ pip install -r requirements.txt
 uvicorn main:app --reload
 ## 默认账号
 admin / 123456
+## 前端运行
+用微信开发者工具打开项目，在详情-本地设置中勾选“不校验合法域名”。
