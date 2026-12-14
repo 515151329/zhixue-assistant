@@ -1,0 +1,15 @@
+<view style="padding: 20px;">
+  <text style="font-size: 20px; font-weight: bold; display: block; margin-bottom: 20px;">我的待办列表</text>
+  
+  <!-- 循环展示后端返回的待办事项 -->
+  <view wx:for="{{todos}}" wx:key="id" style="padding: 12px; border-bottom: 1px solid #eee; color: #333;">
+    {{item.content}}
+  </view>
+
+  <button type="warn" bindtap="askAI" style="margin-top: 40px;">让 AI 帮我拆解任务</button>
+  
+  <view style="margin-top: 20px; background: #eef2f9; padding: 15px; border-radius: 8px; border: 1px solid #d0dceb;">
+    <text style="font-weight: bold; color: #0052d9;">AI 建议：</text>
+    <view style="margin-top: 8px; font-size: 14px; color: #333;">{{aiText}}</view>
+  </view>
+</view>

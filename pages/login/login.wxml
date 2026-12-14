@@ -1,0 +1,6 @@
+<view class="container">
+  <view class="title">智学助手</view>
+  <input class="input" placeholder="请输入账号 (admin)" bindinput="onUserInput" />
+  <input class="input" placeholder="请输入密码 (123456)" password bindinput="onPwdInput" />
+  <button type="primary" bindtap="doLogin" style="margin-top: 30px;">登 录</button>
+</view>
